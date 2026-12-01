@@ -1,0 +1,33 @@
+# Unreal local/generated files
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+/Build/Windows/FileOpenOrder/
+# Third-party source assets are not distributed here
+/Content/
+# Model weights and packaged runtime
+/Models/
+/Runtime/
+# Live outputs are not the reviewed research dataset
+/결과/
+/.vs/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+_WorkLog.md
+.env
+.env.*
+!.env.example
+
+# Research payloads are distributed as Release assets
+/ResearchData/*.zip
+/ResearchData/*.xlsx
+/ResearchData/file_manifest.json

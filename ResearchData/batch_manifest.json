@@ -1,0 +1,72 @@
+[
+  {
+    "pc": "P1",
+    "batch_id": "20261107T163333_matrix_07db2800",
+    "status": "Finished",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P1",
+    "batch_id": "20261127T085843_matrix_b55dacfe",
+    "status": "Cancelled",
+    "ablation": "gbnf_comparison_20261124",
+    "group": "additional_gbnf"
+  },
+  {
+    "pc": "P1",
+    "batch_id": "20261127T090026_matrix_5507bf06",
+    "status": "Finished",
+    "ablation": "gbnf_comparison_20261124",
+    "group": "additional_gbnf"
+  },
+  {
+    "pc": "P1",
+    "batch_id": "20261127T095700_matrix_nogbnf_47c7b40e",
+    "status": "Finished",
+    "ablation": "gbnf_comparison_20261124",
+    "group": "additional_gbnf"
+  },
+  {
+    "pc": "P2",
+    "batch_id": "20261107T021523_matrix_112e1361",
+    "status": "Finished",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P4",
+    "batch_id": "20261107T062931_matrix_81d064be",
+    "status": "Cancelled",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P4",
+    "batch_id": "20261107T063559_matrix_e0aac5ce",
+    "status": "Cancelled",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P4",
+    "batch_id": "20261107T063841_matrix_09b92b63",
+    "status": "Finished",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P3",
+    "batch_id": "20261105T000016_matrix_1c6497ad",
+    "status": "Finished",
+    "ablation": null,
+    "group": "main"
+  },
+  {
+    "pc": "P3",
+    "batch_id": "20261108T002252_matrix_8443d438",
+    "status": "Finished",
+    "ablation": null,
+    "group": "main"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "source": "D:\\Benchmark\\Windows\\Saved\\BenchmarkMatrices\\20261107T163333_matrix_07db2800\\gemma4-e4b-ud-q4-k-xl\\export\\cases.json",
+  "sha256": "340aa133dcdf9f114b66dd5e27ffd52c275d4db9a26d478b20f2c6acddaba6cb",
+  "note": "Exact existing task export; speed probes excluded by Basalt runner."
+}

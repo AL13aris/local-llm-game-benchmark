@@ -1,0 +1,43 @@
+{
+  "verified": {
+    "json_numeric_structure_preserved": 63892,
+    "request_log_rows": 54335,
+    "xlsx_xml_parts": 4161,
+    "xlsx_files": 86,
+    "csv_shapes_numbers_ox_preserved": 155
+  },
+  "changes": {
+    "changed": 57503,
+    "identical": 64952
+  },
+  "request_rows_by_group": {
+    "main_all_phases": 50840,
+    "main_main": 47001,
+    "additional_gbnf_all_phases": 3392,
+    "additional_gbnf_main": 3200
+  },
+  "public_files_scanned": 122455,
+  "source_files_rehashed_unchanged": 122455,
+  "remaining_pattern_hits": [],
+  "excluded_file_types": {
+    "[no extension]": 2449,
+    ".png": 821,
+    ".stop": 794,
+    ".zip": 3
+  },
+  "pc_aliases": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "metadata_only_xlsx_patch": true,
+  "original_to_public_identity_map_published": false,
+  "status": "verified_anonymized_copy",
+  "limitations": [
+    "Pseudonymization, not proof of irreversible anonymity; hardware and dates remain for research reproducibility.",
+    "Images, ZIP attachments, backup folders and transient stop markers excluded.",
+    "Workbooks were not recalculated; numeric cells, formula text, graph structure and evaluation results preserved.",
+    "Source snapshots retain existing incomplete/cancelled records and evaluation status; privacy processing does not certify thesis inclusion or evaluation completion."
+  ]
+}

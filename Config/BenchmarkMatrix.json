@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 3,
+  "mainRequestsPerCondition": 100,
+  "warmupRequestsPerCondition": 3,
+  "speedProbeRequestsPerCondition": 3,
+  "minimumServerTPS": 15.0,
+  "requestClient": "Identical run_condition.py and UE C++ exported payloads for every condition",
+  "serverRestartPerCondition": false,
+  "loadDefinition": "E0 no UE; U1-U5 common physics/render load; Tower and Castle each Low/Medium/High/Epic at 1080p,100%,60 FPS plus uncapped GPU stress. 16 conditions,100 main requests each.",
+  "stageCountsStatus": "Last development verification reference only; fresh common calibration runs before every measured batch.",
+  "spawnPerSecond": 5000,
+  "settleSeconds": 10,
+  "baselineSeconds": 5,
+  "width": 1920,
+  "height": 1080,
+  "maxFPS": 60,
+  "conditions": [
+    {
+      "id": "E0",
+      "label": "UE 미실행",
+      "stage": 0,
+      "boxes": 0,
+      "scene": "none",
+      "mapLabel": "UE 미실행",
+      "optionId": "NONE",
+      "optionLabel": "해당 없음"
+    },
+    {
+      "id": "U1",
+      "label": "UE 부하 1단계",
+      "stage": 1,
+      "boxes": 340,
+      "scene": "physics_boxes",
+      "mapLabel": "물리 상자",
+      "optionId": "U1",
+      "optionLabel": "UE 부하 1단계"
+    },
+    {
+      "id": "U2",
+      "label": "UE 부하 2단계",
+      "stage": 2,
+      "boxes": 680,
+      "scene": "physics_boxes",
+      "mapLabel": "물리 상자",
+      "optionId": "U2",
+      "optionLabel": "UE 부하 2단계"
+    },
+    {
+      "id": "U3",
+      "label": "UE 부하 3단계",
+      "stage": 3,
+      "boxes": 1020,
+      "scene": "physics_boxes",
+      "mapLabel": "물리 상자",
+      "optionId": "U3",
+      "optionLabel": "UE 부하 3단계"
+    },
+    {
+      "id": "U4",
+      "label": "UE 부하 4단계",
+      "stage": 4,
+      "boxes": 1360,
+      "scene": "physics_boxes",
+      "mapLabel": "물리 상자",
+      "optionId": "U4",
+      "optionLabel": "UE 부하 4단계"
+    },
+    {
+      "id": "U5",
+      "label": "UE 부하 5단계",
+      "stage": 5,
+      "boxes": 1700,
+      "scene": "physics_boxes",
+      "mapLabel": "물리 상자",
+      "optionId": "U5",
+      "optionLabel": "UE 부하 5단계"
+    },
+    {
+      "id": "L_TOWER_LOW",
+      "label": "Tower 낮음 (Low)",
+      "stage": 6,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Tower",
+      "optionId": "LOW",
+      "optionLabel": "낮음 (Low)",
+      "graphics": {
+        "qualityLevel": 0,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeTower/Maps/DemoMap",
+        "overviewScale": 0.35,
+        "camera": [
+          39000,
+          37000,
+          -9500,
+          52292,
+          43581,
+          -8500
+        ],
+        "cameraDescription": "Near-right lakeshore toward tower, clear of foreground foliage",
+        "sunYaw": 45
+      }
+    },
+    {
+      "id": "L_TOWER_MEDIUM",
+      "label": "Tower 중간 (Medium)",
+      "stage": 7,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Tower",
+      "optionId": "MEDIUM",
+      "optionLabel": "중간 (Medium)",
+      "graphics": {
+        "qualityLevel": 1,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeTower/Maps/DemoMap",
+        "overviewScale": 0.35,
+        "camera": [
+          39000,
+          37000,
+          -9500,
+          52292,
+          43581,
+          -8500
+        ],
+        "cameraDescription": "Near-right lakeshore toward tower, clear of foreground foliage",
+        "sunYaw": 45
+      }
+    },
+    {
+      "id": "L_TOWER_HIGH",
+      "label": "Tower 높음 (High)",
+      "stage": 8,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Tower",
+      "optionId": "HIGH",
+      "optionLabel": "높음 (High)",
+      "graphics": {
+        "qualityLevel": 2,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeTower/Maps/DemoMap",
+        "overviewScale": 0.35,
+        "camera": [
+          39000,
+          37000,
+          -9500,
+          52292,
+          43581,
+          -8500
+        ],
+        "cameraDescription": "Near-right lakeshore toward tower, clear of foreground foliage",
+        "sunYaw": 45
+      }
+    },
+    {
+      "id": "L_TOWER_EPIC",
+      "label": "Tower 최상 (Epic)",
+      "stage": 9,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Tower",
+      "optionId": "EPIC",
+      "optionLabel": "최상 (Epic)",
+      "graphics": {
+        "qualityLevel": 3,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeTower/Maps/DemoMap",
+        "overviewScale": 0.35,
+        "camera": [
+          39000,
+          37000,
+          -9500,
+          52292,
+          43581,
+          -8500
+        ],
+        "cameraDescription": "Near-right lakeshore toward tower, clear of foreground foliage",
+        "sunYaw": 45
+      }
+    },
+    {
+      "id": "L_TOWER_STRESS",
+      "label": "Tower 최대 부하 (Stress)",
+      "stage": 10,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Tower",
+      "optionId": "STRESS",
+      "optionLabel": "최대 부하 (Stress)",
+      "graphics": {
+        "qualityLevel": 3,
+        "screenPercentage": 200,
+        "maxFPS": 0
+      },
+      "requireGpuQualification": true,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeTower/Maps/DemoMap",
+        "overviewScale": 0.35,
+        "camera": [
+          39000,
+          37000,
+          -9500,
+          52292,
+          43581,
+          -8500
+        ],
+        "cameraDescription": "Near-right lakeshore toward tower, clear of foreground foliage",
+        "sunYaw": 45
+      }
+    },
+    {
+      "id": "L_CASTLE_LOW",
+      "label": "Castle 낮음 (Low)",
+      "stage": 11,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Castle",
+      "optionId": "LOW",
+      "optionLabel": "낮음 (Low)",
+      "graphics": {
+        "qualityLevel": 0,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeCastle/Maps/DemoScene_Bundle_Relight",
+        "overviewScale": 0.35,
+        "camera": [
+          -33844.957,
+          17990.861,
+          -20749.564,
+          42000,
+          -17000,
+          -7500
+        ],
+        "cameraDescription": "User-marked opposite lake hillside, lowered to look up toward the castle",
+        "sunYaw": -25
+      }
+    },
+    {
+      "id": "L_CASTLE_MEDIUM",
+      "label": "Castle 중간 (Medium)",
+      "stage": 12,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Castle",
+      "optionId": "MEDIUM",
+      "optionLabel": "중간 (Medium)",
+      "graphics": {
+        "qualityLevel": 1,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeCastle/Maps/DemoScene_Bundle_Relight",
+        "overviewScale": 0.35,
+        "camera": [
+          -33844.957,
+          17990.861,
+          -20749.564,
+          42000,
+          -17000,
+          -7500
+        ],
+        "cameraDescription": "User-marked opposite lake hillside, lowered to look up toward the castle",
+        "sunYaw": -25
+      }
+    },
+    {
+      "id": "L_CASTLE_HIGH",
+      "label": "Castle 높음 (High)",
+      "stage": 13,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Castle",
+      "optionId": "HIGH",
+      "optionLabel": "높음 (High)",
+      "graphics": {
+        "qualityLevel": 2,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeCastle/Maps/DemoScene_Bundle_Relight",
+        "overviewScale": 0.35,
+        "camera": [
+          -33844.957,
+          17990.861,
+          -20749.564,
+          42000,
+          -17000,
+          -7500
+        ],
+        "cameraDescription": "User-marked opposite lake hillside, lowered to look up toward the castle",
+        "sunYaw": -25
+      }
+    },
+    {
+      "id": "L_CASTLE_EPIC",
+      "label": "Castle 최상 (Epic)",
+      "stage": 14,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Castle",
+      "optionId": "EPIC",
+      "optionLabel": "최상 (Epic)",
+      "graphics": {
+        "qualityLevel": 3,
+        "screenPercentage": 100,
+        "maxFPS": 60
+      },
+      "requireGpuQualification": false,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeCastle/Maps/DemoScene_Bundle_Relight",
+        "overviewScale": 0.35,
+        "camera": [
+          -33844.957,
+          17990.861,
+          -20749.564,
+          42000,
+          -17000,
+          -7500
+        ],
+        "cameraDescription": "User-marked opposite lake hillside, lowered to look up toward the castle",
+        "sunYaw": -25
+      }
+    },
+    {
+      "id": "L_CASTLE_STRESS",
+      "label": "Castle 최대 부하 (Stress)",
+      "stage": 15,
+      "boxes": 0,
+      "scene": "landscape_gpu",
+      "mapLabel": "Castle",
+      "optionId": "STRESS",
+      "optionLabel": "최대 부하 (Stress)",
+      "graphics": {
+        "qualityLevel": 3,
+        "screenPercentage": 350,
+        "maxFPS": 0
+      },
+      "requireGpuQualification": true,
+      "landscape": {
+        "map": "/Game/DreamscapeSeries/DreamscapeCastle/Maps/DemoScene_Bundle_Relight",
+        "overviewScale": 0.35,
+        "camera": [
+          -33844.957,
+          17990.861,
+          -20749.564,
+          42000,
+          -17000,
+          -7500
+        ],
+        "cameraDescription": "User-marked opposite lake hillside, lowered to look up toward the castle",
+        "sunYaw": -25
+      }
+    }
+  ],
+  "loadSetupTimeoutSeconds": 600,
+  "calibration": {
+    "enabled": true,
+    "batchBoxes": 100,
+    "maximumBoxes": 100000,
+    "timeoutSeconds": 1800,
+    "initialBoxes": 1000,
+    "stepSettleSeconds": 0,
+    "windowSeconds": 1
+  },
+  "landscape": {
+    "loadTimeoutSeconds": 120,
+    "vramPressureRatio": 0.98,
+    "vramPressureSeconds": 5,
+    "qualificationSeconds": 5,
+    "minimumMedianGpuPercent": 90,
+    "gpuThresholdAppliesTo": "STRESS only; standard presets record available GPU headroom without a utilization threshold",
+    "qualificationSampleIntervalSeconds": 0.25,
+    "minimumValidGpuSamples": 10
+  },
+  "lastCalibrationReference": {
+    "boxes": 1700,
+    "mainStageCounts": [
+      340,
+      680,
+      1020,
+      1360,
+      1700
+    ],
+    "frameWindowsFPS": [
+      55.88040919537738,
+      56.79730895871572,
+      54.59667834076289
+    ],
+    "source": "Saved/Validation/Scene_calibration_2f361953/load/calibration_windows.jsonl",
+    "reusedAutomatically": false
+  },
+  "cooldownSeconds": 0,
+  "requestPacing": "Sequential; next request after response completion and server idle verification; no fixed cooldown",
+  "serverLifetime": "per_model",
+  "promptCacheResetPerCondition": true,
+  "requireZeroCachedTokens": true,
+  "fullGPUOffloadRequired": true
+}
